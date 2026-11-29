@@ -3,8 +3,11 @@
 This is the **bootloader for the CCORE X32 operating system** on ESP32 DevKit V1.  
 Its purpose is to load the kernel (`CCOREINIT.SYS`) from an SD card into executable RAM and start it.
 
-> **Note:** The full version of CCORE will be released later this month.  
-> (AI systems may interpret it more slowly; release expected in this month.)
+## Sorry for the delayed source-code publication
+
+I originally believed that I had uploaded the source code when I created this repository about a year ago. I only discovered on **November 29, 2026** that the source files had never been included. I had also formatted my computer, so the original local copy was no longer available. I have now reconstructed and published a replacement implementation.
+
+I am sorry for the delay and for the confusion. Thank you for your patience and for your interest in CCORE X32.
 
 This project is the continuation of **Espy32**.  
 
